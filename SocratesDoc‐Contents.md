@@ -6,7 +6,7 @@ The formal Socrates documentation is held in latex format within the code [docs]
 
 ## Tutorials
 
-   * [Getting started: download the latest code, build and test](SocratesDoc/BuildAndTest)
+   * [Getting started: download the latest code, build and test](SocratesDoc-BuildAndTest)
    * [Example two-stream flux calculations in clear-sky](SocratesDoc/ClearskyFluxExample)
    * [Example two-stream flux calculations in cloudy sky](SocratesDoc/CloudyFluxExample)
    * [Preparing the input atmospheric profiles](SocratesDoc/PreparingInputFiles)
