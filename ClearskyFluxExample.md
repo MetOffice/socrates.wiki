@@ -1,3 +1,5 @@
+**Prev**: [Building and testing the latest Socrates code](BuildAndTest)
+
 # Example two-stream flux calculations in clear-sky
 
 The executable used to calculate radiative fluxes or radiances from netCDF input is called ''l_run_cdf''. This may be run directly from the command line and will then prompt for the required input options. Alternatively, a wrapper script called ''Cl_run_cdf'' can be used which allows a more concise way of supplying input options. Here we will use the script ''Cl_run_cdf'' to run through the simplest options to solve for radiative fluxes in a clear-sky atmosphere.
@@ -200,4 +202,6 @@ fmove case6 case6_sw260_all
 ncplot case6_sw260_all.vflx &
 ```
 
-These plots display the spectral effect of the combined gas absorption and Rayleigh scattering. By altering the flags described above the effect of individual gases etc. on the top-of-atmosphere and surface spectra can be studied. 
+These plots display the spectral effect of the combined gas absorption and Rayleigh scattering. By altering the flags described above the effect of individual gases etc. on the top-of-atmosphere and surface spectra can be studied.
+
+**Next**: [Example two-stream flux calculations in cloudy sky](CloudyFluxExample)
