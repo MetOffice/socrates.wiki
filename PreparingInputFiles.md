@@ -38,7 +38,7 @@ For UM (or other GCM) users, there is currently no standard way to convert atmos
 ## Preparing input profiles using raw_input
 
 This Fortran routine takes an input file of ASCII data in columns and produces the required files representing each column in CDL format (which can then be converted to netCDF with Ccdl2cdf).
-In the input file, columns of data are given between *PROFILE and *END directives. At the head of each column the variable name is given followed by the units in brackets. The variable names and units recognized by the code are given in the appendix to the [attachment:socrates_userguide.pdf:wiki:WikiStart User Guide]. This code will perform a unit conversion from the units given in the header to the SI units required by the radiative transfer code.
+In the input file, columns of data are given between *PROFILE and *END directives. At the head of each column the variable name is given followed by the units in brackets. The variable names and units recognized by the code are given in the appendix to the [Socrates User Guide](https://github.com/MetOffice/socrates/releases/latest). This code will perform a unit conversion from the units given in the header to the SI units required by the radiative transfer code.
 
 Examples of using the raw_input routine are given in examples/raw_input/run_me and examples/prsc/. The first example converts trace gas amounts in parts-per-million by volume to the units of kg/kg (or "none") required by the code. To view the input file:
 
