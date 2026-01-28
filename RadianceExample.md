@@ -1,3 +1,5 @@
+**Prev**: [Generating gas absorption coefficients (correlated-k)](GasAbsorption)
+
 # Example spherical harmonics radiance calculation
 
 The calculation of radiances using spherical harmonics in the Socrates code has been described in Ringer et. al. 2003 ([10.1256/qj.02.61](http://dx.doi.org/10.1256/qj.02.61)) for the long-wave and in Thelen & Edwards 2013 ([10.1002/qj.2034](http://dx.doi.org/10.1002/qj.2034)) for the short-wave. These are good starting points if you wish to use the code for this purpose. Here we will just illustrate how to set up the input files and describe the options involved in a simple example.
@@ -201,3 +203,5 @@ less wk_mls.radn
 ```
 
 Currently, radiance output is not handled by the ncplot utility.
+
+**Next**: [Contents](Home)
