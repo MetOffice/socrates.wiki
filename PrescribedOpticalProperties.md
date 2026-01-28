@@ -1,3 +1,5 @@
+**Prev**: [Preparing input files of atmospheric profiles](PreparingInputFiles)
+
 # Prescribed optical properties for clouds and aerosols
 
 The basic optical properties required by the radiation code for each layer of the atmosphere are the coefficients for absorption, scattering and the scattering phase function. These are generally parametrised for each radiatively active species in the spectral file, but in the case of clouds and aerosols it is also possible to prescribe the optical properties directly for the given atmospheric profile.
@@ -123,3 +125,5 @@ This was created from the text files provided for the CIRC intercomparison, and 
 ```
 less $RAD_DIR/python/circ2nc.py
 ```
+
+**Next**: [Modifying the spectral configuration: spectral files](SpectralFiles)
