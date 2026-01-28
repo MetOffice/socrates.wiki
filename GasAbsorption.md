@@ -1,3 +1,5 @@
+**Prev**: [Parametrised optical properties for clouds and aerosols](ParametrisedOpticalProperties)
+
 # Generating gas absorption coefficients (correlated-k)
 
 The correlated-k method may be used to generate data for line and continuum absorption.
@@ -55,3 +57,5 @@ EOF
 ```
 less sp_sw_6_skel
 ```
+
+**Next**: [Example spherical harmonics radiance calculation](RadianceExample)
