@@ -1,3 +1,5 @@
+**Prev**: [Example two-stream flux calculations in cloudy sky](CloudyFluxExample)
+
 # Preparing input files of atmospheric profiles
 
 This tutorial supplements the information given on producing input files in chapter 5 of the Socrates User Guide ([pdf can be downloaded from the latest release](https://github.com/MetOffice/socrates/releases/latest)).
@@ -186,3 +188,5 @@ Ccdl2cdf sw_ts_cloudy_$ATM.hrts
 ncdiff nc_sw_sph_cloudy_$ATM.hrts nc_sw_ts_cloudy_$ATM.hrts nc_sw_diff_cloudy_$ATM.hrts
 ncplot nc_sw_diff_cloudy_$ATM.hrts &
 ```
+
+**Next**: [Prescribed optical properties for clouds and aerosols](PrescribedOpticalProperties)
