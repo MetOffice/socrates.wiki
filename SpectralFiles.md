@@ -1,3 +1,5 @@
+**Prev**: [Prescribed optical properties for clouds and aerosols](PrescribedOpticalProperties)
+
 # Modifying the spectral configuration: spectral files
 
 The discretization in frequency within the radiation code is not fixed. This is set externally in the spectral file which contains the band breakdown to be used for the radiative transfer calculations and the optical properties for all the radiative processes determined for these bands. A number of standard spectral files are available in $RAD_DIR/data/spectra/ including those used for previous Hadley Centre climate configurations:
@@ -67,3 +69,5 @@ less sp_sw_6_skel
 ```
 
 The LW file is produced in a similar way with $RAD_DIR/examples/sp_lw_jm/mk_sp_lw_9_skel except that a polynomial fit to the thermal source function is added for block 6 instead of blocks 2 and 3.
+
+**Next**: [Parametrised optical properties for clouds and aerosols](ParametrisedOpticalProperties)
