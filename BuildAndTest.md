@@ -1,3 +1,5 @@
+**Prev**: [Contents](Home)
+
 # Building and testing the latest Socrates code
 
 ## Socrates dependencies
@@ -80,3 +82,5 @@ cd examples
 If all is well, each test should report "OK" and at the end "All passed".
 
 The KGOs are results from runs made in the Met Office using the ifort and gfortran compilers. If different compilers are used then the results are expected to differ in the less significant digits, so the tests will return "Some tests failed" and state the output files that differ. These can be checked manually to see if the differences are significant. External users can provide their own KGOs and Mk_cmd files so that the build and tests work out-of-the box for future versions of the code.
+
+**Next**: [Example two-stream flux calculations in clear-sky](ClearskyFluxExample)
