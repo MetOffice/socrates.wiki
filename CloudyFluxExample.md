@@ -1,3 +1,5 @@
+**Prev**: [Example two-stream flux calculations in clear-sky](ClearskyFluxExample)
+
 # Example two-stream flux calculations in cloudy sky
 
 This tutorial follows on from the [clear-sky example](ClearskyFluxExample) but we will make a new directory and copy in the input profiles used for clear-sky calculations again for clarity:
@@ -123,3 +125,5 @@ There are two options for the treatment of vertical overlap of the cloud regions
 ### Generate and sample a sub-grid cloud field
 
 Set using the option -C 10 with either -K 1 or 2 (which then require the input fields described above for these two options). Further options for the configuration of the sub-grid cloud are then required. These will not be described here, but an example calculation is given in examples/netcdf/mcica/.
+
+**Next**: [Preparing input files of atmospheric profiles](PreparingInputFiles)
