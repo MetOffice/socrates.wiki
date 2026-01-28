@@ -1,3 +1,5 @@
+**Prev**: [Modifying the spectral configuration: spectral files](SpectralFiles)
+
 # Parametrised optical properties for clouds and aerosols
 
 We have seen in the tutorial on [prescribed optical properties](PrescribedOpticalProperties) how to generate optical properties for cloud droplets using the routine Cscatter. There a single size distribution was used, but in general this will vary for different atmospheric columns and it is useful (particularly for GCMs) to provide a parametrised fit of the optical properties as a function of the effective radius. This can be added to the spectral file as block 10 for cloud droplets (and similarly block 11 for aerosols and 12 for ice crystals).
@@ -94,3 +96,5 @@ EOF
 ```
 less sp_sw_6_skel
 ```
+
+**Next**: [Generating gas absorption coefficients (correlated-k)](GasAbsorption)
